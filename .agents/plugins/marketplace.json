@@ -1,0 +1,20 @@
+{
+  "name": "aidatim",
+  "interface": {
+    "displayName": "Aidatım"
+  },
+  "plugins": [
+    {
+      "name": "aidatim-sirket",
+      "source": {
+        "source": "local",
+        "path": "./plugins/aidatim-sirket"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

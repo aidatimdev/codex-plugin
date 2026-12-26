@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aidatim-sirket",
+  "version": "1.0.0",
+  "description": "Site ve apartman yönetim şirketleri için Aidatım Şirket bağlantısı: sakin borcu, tahsilat, masraf, borçlandırma ve raporlar.",
+  "author": {
+    "name": "Aidatım",
+    "url": "https://aidatim.ai"
+  },
+  "homepage": "https://aidatim.ai/yapay-zeka",
+  "repository": "https://github.com/aidatimdev/codex-plugin",
+  "license": "MIT",
+  "keywords": [
+    "aidatim",
+    "site-yonetimi",
+    "apartman-yonetimi",
+    "aidat",
+    "tahsilat",
+    "muhasebe"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Aidatım Şirket",
+        "shortDescription": "Aidatım kayıtlarıyla çalışın",
+        "longDescription": "Aidatım, site ve apartman yönetim şirketlerinin kullandığı yönetim yazılımıdır. Bu eklenti ChatGPT'yi ve Codex'i Aidatım Şirket hesabınıza bağlar: sakin borcu, tahsilat, masraf, borçlandırma, malik değişikliği ve ay sonu raporları. Bağlantı varsayılan olarak yalnız okur. Kayıt oluşturan her işlem önce önizleme olarak hazırlanır ve siz onaylamadan kayıt oluşmaz. Para aktarımı yapılmaz.",
+        "developerName": "Aidatım",
+        "category": "Productivity",
+        "capabilities": [],
+        "websiteURL": "https://aidatim.ai",
+        "supportURL": "https://aidatim.ai/iletisim",
+        "privacyPolicyURL": "https://aidatim.ai/gizlilik",
+        "termsOfServiceURL": "https://aidatim.ai/kullanim-kosullari",
+        "brandColor": "#FF4701",
+        "defaultPrompt": [
+          "Bu ayın tahsilat ve borç özetini çıkar",
+          "A Blok 5 numaranın güncel borcunu göster",
+          "Şu faturayı masraf olarak kaydet"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}
