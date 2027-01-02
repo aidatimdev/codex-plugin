@@ -84,11 +84,11 @@ Tanımlı bir ofis kartı kendiliğinden çalışmaz. Asistan işi siz istediği
 ## Güvenlik
 
 - Codex yalnız sizin panel yetkinizin kapsadığı kayıtları görür. Hangi bölümlerin ve tesislerin açılacağını bağlanırken siz seçersiniz.
-- Bağlantı varsayılan olarak yalnız okur.
-- Şirketinizde kayıt oluşturma açıksa her işlem önce önizleme olarak hazırlanır. Siz açıkça onaylamadan kayıt oluşmaz. Şirketiniz onayın yalnız panelden verilmesini de seçebilir.
+- Bağlantı varsayılan olarak yalnız okur. İşlem yapmak için gerekli modüle yazma iznini yeni yetkilendirmede siz verirsiniz. Yalnız okuma isteyen uygulamalar bu yetkilendirmede salt okunur kalır.
+- Şirketinizde yazma açıksa her işlem ayrı önizleme ve açık onay gerektirir. Şirketiniz onayın yalnız panelden verilmesini de seçebilir.
 - Tahsilat, masraf ve borçlandırma kayıtları muhasebe kaydıdır. Bağlantı para aktarmaz, kart ya da banka işlemi başlatmaz.
 - Duyuru ve mesaj hazırlığında önizlemede gösterilen kapsamı, dış etkiyi ve varsa SMS kredi üst sınırını onaylayın. Kuyruğa alınan ve alıcısına ulaşan mesajlar ayrı izlenir.
-- Kayıt silme, makbuz iptali ve kullanıcı yetkisi işlemleri için paneli kullanın.
+- İletişim yazma izni ve ayrıca duyuru silme izni olan hesap yetkilisi, araç sunuluyorsa tek bir tesis duyurusunun kalıcı silinmesi için önizleme alabilir. Karar yalnız Şirket panelinde **Onay Bekleyen İşlemler** ekranından verilir. Sakin veya mali kayıt silme, toplu ya da şirket geneli silme, makbuz iptali ve kullanıcı yetkisi işlemleri bağlantının kapsamı dışındadır.
 - Parolanızı yalnız tarayıcıda açılan Aidatım giriş sayfasına yazın. Eklentiye ya da sohbete parola ve anahtar yazılmaz.
 - Bağlantıyı panelde **Ayarlar → Yapay Zekâ Bağlantılarım** ekranından istediğiniz an iptal edebilirsiniz.
 
@@ -159,8 +159,8 @@ Sign in on the Aidatım page in your browser with your panel e-mail address and 
 
 - You need an Aidatım Şirket user account, and the AI connection must not be switched off for your company. It is on by default; if your company or Aidatım has switched it off, you see a message at sign-in and should contact your company administrator.
 - The connection address is the same for everyone. If you work with more than one company, you choose one after signing in.
-- The connection is read-only by default. Where a company enables record creation, every operation is prepared as a preview first and nothing is saved without your explicit approval.
-- The connection never moves money and never deletes records.
+- The connection is read-only by default. Grant write access to the relevant module when you authorize again. A client that requests read-only access stays read-only for that authorization. Each operation requires its own preview and explicit approval.
+- If the tool is available, account administrators with Communications write access and separate announcement deletion permission can preview permanent deletion of one announcement directly linked to one facility. Approve it only under Pending Approvals in the Şirket panel. Resident and financial record deletion, company-wide and bulk deletion, receipt voiding and money transfers are outside the connection's scope.
 - The skill and the tool descriptions are in Turkish.
 
 First use of the office
